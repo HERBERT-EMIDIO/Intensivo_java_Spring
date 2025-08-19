@@ -18,14 +18,14 @@ public class Game {
 	private Long id;
 	private String title;
 	
-	@Column(name = "game_year")
+	@Column(name = "game_year") //para mudar o nome no banco(customizar a coluna )
 	private Integer year;
 	private String genre;
 	private String platforms;
 	private Double score;
 	private String imgUrl;
 	
-	@Column(columnDefinition = "TEXT")
+	@Column(columnDefinition = "TEXT") // para texto longo
 	private String shortDescription;
 
 	@Column(columnDefinition = "TEXT")
@@ -118,7 +118,10 @@ public class Game {
 	public void setLongDescription(String longDescription) {
 		this.longDescription = longDescription;
 	}
-
+	
+	
+	
+//COMPARAR OS OBEJTOS 
 	@Override
 	public int hashCode() {
 		return Objects.hash(id);
